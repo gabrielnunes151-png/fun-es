@@ -1,0 +1,4 @@
+const soma = function(n) {
+    return n + 2;
+};
+console.log(soma(2)); // 4
